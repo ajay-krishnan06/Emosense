@@ -1,0 +1,14 @@
+torch
+torchvision
+transformers
+scikit-learn
+opencv-python
+mediapipe
+fastapi
+uvicorn
+psycopg2
+sqlalchemy
+python-dotenv
+pandas
+matplotlib
+seaborn
